@@ -1,6 +1,4 @@
 # Beet
-***
-
 
 ## Introducción
 
