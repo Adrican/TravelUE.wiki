@@ -38,10 +38,11 @@ Se ha usado la fuente gratuita [Mistletoe de Barland](http://www.dafont.com/es/s
 
 ### Paleta
 * Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores se usan diferentes tonalidades para representar sombreados. 
-![](http://imgur.com/a/odLX9)
+![](http://i.imgur.com/hsqVJuY.png)
 
 ### Mock Ups
 Puede ver todas las ventanas creadas en un principio de la aplicacion en el siguiente enlace al [Mock Up](https://app.moqups.com/Adrican/IENc3mGDKQ/view/page/a99716fc7)
+
 En un principio tuvimos una idea de logo y estética de la aplicación, tuvimos varias opciones de logo, las cuales tuvimos que descartar hasta quedarnos con el siguiente logo
 ![](http://imgur.com/a/Tdldj)
 
