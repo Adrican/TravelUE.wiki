@@ -32,7 +32,7 @@ Para llevar a cabo las pruebas y poder testear la aplicación vamos a usar vario
 ## Diseño
 
 ### Fuente
-Se ha usado la fuente gratuita [Mistletoe de Barland](http://www.dafont.com/es/search.php?q=mistletoe)
+Se ha usado la fuente gratuita [Mistletoe de Barland](http://www.dafont.com/es/search.php?q=mistletoe) de [Dafont](http://www.dafont.com/es/)
 
 ### Paleta
 * Se ha usado la siguiente paleta de colores. Cabe destacar que de dichos colores se usan diferentes tonalidades para representar sombreados. 
@@ -41,10 +41,15 @@ Se ha usado la fuente gratuita [Mistletoe de Barland](http://www.dafont.com/es/s
 ### Mock Ups
 Puede ver todas las ventanas creadas en un principio de la aplicacion en el siguiente enlace al [Mock Up](https://app.moqups.com/Adrican/IENc3mGDKQ/view/page/a99716fc7)
 
-En un principio tuvimos una idea de logo y estética de la aplicación, tuvimos varias opciones de logo, las cuales tuvimos que descartar hasta quedarnos con el siguiente logo
-![](http://i.imgur.com/bzNrMm1.png)
+En un principio tuvimos una idea de logo y estética de la aplicación, tuvimos varias opciones de logo, las cuales tuvimos que descartar hasta quedarnos con el siguiente logo:
 
-* Pantalla Principal
+![](http://i.imgur.com/sqwyUsg.png)
 
-![](http://i.imgur.com/OXQ09n1.png)
+* Pantalla Registro
+
+![](http://i.imgur.com/yYjK6e1.png)
+
+* Pagina Registro 2
+
+
 
