@@ -3,23 +3,23 @@
 
 
 ## Introducción
-***
+
 Beet es un proyecto integrador basado en la aplicación de compartir coche (BlaBlaCar) propuesto a los alumnos de 2º de DAM de la Universidad Europea de Madrid. Nuestra propuesta es esta aplicación, la cual diferencia entre usuarios, conductores y pasajeros, para realizar un trayecto desde su ubicación hasta la Universidad Europea.
 
 
 ## Requisitos
-***
+
 * Sistema Operativo: Android
 * SDK Minima: API 16, Android 4.0.x (Jelly Bean)
 * Compilación con JDK 1.7
 * Dispositivos: Smartphones y Tablet
 
 ## Permisos
-***
+
 //Esperando a que el adriancito me diga los permisos
 
 ## Virtualización y Pruebas
-***
+
 Para llevar a cabo las pruebas y poder testear la aplicación vamos a usar varios dispositivos
 
 ### Físicos
@@ -32,7 +32,7 @@ Para llevar a cabo las pruebas y poder testear la aplicación vamos a usar vario
 * Moviles: Google Nexus 5x (5,2") Version 7.0
 
 ## Diseño
-***
+
 ### Fuente
 Se ha usado la fuente gratuita [Mistletoe de Barland](http://www.dafont.com/es/search.php?q=mistletoe)
 
