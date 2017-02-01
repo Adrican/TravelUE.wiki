@@ -47,5 +47,6 @@ En un principio tuvimos una idea de logo y estética de la aplicación, tuvimos 
 ![](http://i.imgur.com/bzNrMm1.png)
 
 * Pantalla Principal
+
 ![](http://i.imgur.com/OXQ09n1.png)
 
