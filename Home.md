@@ -1,1 +1,1 @@
-Welcome to the TravelUE wiki!
+Welcome to the Beet wiki!
