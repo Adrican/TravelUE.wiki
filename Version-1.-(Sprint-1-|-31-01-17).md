@@ -1,5 +1,7 @@
 # Beet
 
+
+
 ## Introducción
 
 Beet es un proyecto integrador basado en la aplicación de compartir coche (BlaBlaCar) propuesto a los alumnos de 2º de DAM de la Universidad Europea de Madrid. Nuestra propuesta es esta aplicación, la cual diferencia entre usuarios, conductores y pasajeros, para realizar un trayecto desde su ubicación hasta la Universidad Europea.
