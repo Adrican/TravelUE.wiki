@@ -2,18 +2,21 @@
 
 ## Interfaz
 
-* Pantalla de Login: 
+* Cambios estéticos de movimiento dentro de las tab
 
-<p align="center"><img src ="http://i.imgur.com/Zgpmh6B.png" /></p>
 
-* Pantalla de Register: 
+* Pantalla Principal Rutas: 
 
-<p align="center"><img src ="http://i.imgur.com/z2sjFzF.png" /></p>
 
-* Pantalla de Register 2: 
 
-<p align="center"><img src ="http://i.imgur.com/Du5itpC.png" /></p>
+* Pantalla Crear Ruta: 
 
-* Recuperar contrseña:
 
-<p align="center"><img src ="http://i.imgur.com/6g934QT.png" /></p>
+
+* Pantalla Mis Rutas: 
+
+
+
+
+
+
