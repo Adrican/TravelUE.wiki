@@ -31,5 +31,5 @@
 
 * **Nueva Ruta**: Este layout es para crear una nueva ruta, ya seas conductor o pasajero, se ha incorporado una API de Google para que cuando se introduzca el origen y el destino se haga el recorrido en un mapa de Google Maps, usando el logo como punto de partida y final.
 
-<p align="center"><img src ="http://i.imgur.com/iGeLO1P.png" /></p> 
+<p align="center"><img src ="http://i.imgur.com/8iAyQlK.png" /></p> 
 
