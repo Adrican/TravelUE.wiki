@@ -53,24 +53,24 @@ At the beggining we had an idea for the logo and the esthetic of the app, we had
 
 * Register window
 
-![](http://i.imgur.com/u1JVe0M.png)
+<p align="center">![](http://i.imgur.com/u1JVe0M.png)</p>
 
 * Second Register Window
 
-![](http://i.imgur.com/mK6Cuna.png)
+<p align="center">![](http://i.imgur.com/mK6Cuna.png)</p>
 
 * Our routes
 
-![](http://i.imgur.com/XXfpyka.png)
+<p align="center">![](http://i.imgur.com/XXfpyka.png)</p>
 
 
 ### IconSets
 
 [Material.io](https://material.io/icons/)
 
-![](http://i.imgur.com/kukX94f.png)
+<p align="center">![](http://i.imgur.com/kukX94f.png)</p>
 
-![](http://i.imgur.com/0nZKWx3.png)
+<p align="center">![](http://i.imgur.com/0nZKWx3.png)</p>
 
 
 ## App Characteristics
