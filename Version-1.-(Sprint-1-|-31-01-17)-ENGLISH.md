@@ -40,7 +40,7 @@ We have used the free font [Mistletoe de Barland](http://www.dafont.com/es/searc
 ### Color palette
 
 * We have used the following color palette. It is noted, that we use different tones to represent shades.
-<p align="center"><img src ="http://i.imgur.com/hsqVJuY.png</img></p>
+<p align="center"><img src ="http://i.imgur.com/hsqVJuY.png/></p>
 
 ### Mock Ups
 You can see the different windows created at the beggining of the app in the following link for Mock Up
