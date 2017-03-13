@@ -24,7 +24,7 @@
 
 <p align="center"><img src ="http://i.imgur.com/nDrjoTq.png" /></p>
 
-* **Rutas**: Al igual que el layout anterior es una Tab del TabHost principal, en este recycler solo se cargan las rutas que haya creado el usuario.
+* **Mis Rutas**: Al igual que el layout anterior es una Tab del TabHost principal, en este recycler solo se cargan las rutas que haya creado el usuario.
 
 <p align="center"><img src ="http://i.imgur.com/C3OhFct.png" /></p>
 
