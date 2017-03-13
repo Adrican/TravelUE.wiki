@@ -1,3 +1,4 @@
+<p align="center"><img src="http://i.imgur.com/IbtwqI0.png"</img></p>
 # Welcome to the Beet wiki!
 
 ### Componentes del grupo:
