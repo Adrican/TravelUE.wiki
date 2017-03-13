@@ -40,7 +40,7 @@ We have used the free font [Mistletoe de Barland](http://www.dafont.com/es/searc
 ### Color palette
 
 * We have used the following color palette. It is noted, that we use different tones to represent shades.
-<p align="center"><img src ="http://i.imgur.com/hsqVJuY.png/></p>
+<p align="center"><img src ="http://i.imgur.com/hsqVJuY.png"/></p>
 
 ### Mock Ups
 You can see the different windows created at the beggining of the app in the following link for Mock Up
@@ -49,28 +49,28 @@ You can see the different windows created at the beggining of the app in the fol
 
 At the beggining we had an idea for the logo and the esthetic of the app, we had some different options for the logo that we discard until we selected the following logo.
 
-<p align="center"><img src ="http://i.imgur.com/sqwyUsg.png</img></p>
+<p align="center"><img src ="http://i.imgur.com/sqwyUsg.png"</img></p>
 
 * Register window
 
-<p align="center"><img src ="(http://i.imgur.com/u1JVe0M.png</img></p>
+<p align="center"><img src ="(http://i.imgur.com/u1JVe0M.png"</img></p>
 
 * Second Register Window
 
-<p align="center"><img src ="http://i.imgur.com/mK6Cuna.png</img></p>
+<p align="center"><img src ="http://i.imgur.com/mK6Cuna.png"</img></p>
 
 * Our routes
 
-<p align="center"><img src ="http://i.imgur.com/XXfpyka.png</img></p>
+<p align="center"><img src ="http://i.imgur.com/XXfpyka.png"</img></p>
 
 
 ### IconSets
 
 [Material.io](https://material.io/icons/)
 
-<p align="center"><img src ="http://i.imgur.com/kukX94f.png</img></p>
+<p align="center"><img src ="http://i.imgur.com/kukX94f.png"</img></p>
 
-<p align="center"><img src ="http://i.imgur.com/0nZKWx3.png</img></p>
+<p align="center"><img src ="http://i.imgur.com/0nZKWx3.png"</img></p>
 
 
 ## App Characteristics
