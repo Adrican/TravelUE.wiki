@@ -20,5 +20,17 @@
 
 
 
+* **Rutas**: Este es el layout principal de la aplicación, donde se ven las rutas de todos los usuarios, tanto conductores como pasajeros, creamos un TabHost en el cual cargamos en un recycler las CardViews, cambiamos su estética por logos echos por nosotros, también hay un Floating Button que al pincharle hace una accion de desplegable de tres botones hacia arriba, para añadir una ruta, buscar una ruta y volver a cargar todas las rutas.
+
+<p align="center"><img src ="http://i.imgur.com/nDrjoTq.png" /></p>
+
+* **Rutas**: Al igual que el layout anterior es una Tab del TabHost principal, en este recycler solo se cargan las rutas que haya creado el usuario.
+
+<p align="center"><img src ="http://i.imgur.com/C3OhFct.png" /></p>
+
+* **Perfil**: En los dos layout anteriores en el bar de arriba de la app había un logo de una persona, es para ver el perfil del usuario y poder cambiar la nacionalidad, donde vive y que idiomas hablas, la imagen se colapsa cuando se hace scroll hacia arriba y deja ver los demás campos para cambiar
+
+
+<p align="center"><img src ="http://i.imgur.com/KIgoR5H.png" /></p>
 
 
