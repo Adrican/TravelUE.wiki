@@ -12,9 +12,13 @@ https://www.youtube.com/channel/UC7Cjc2sxBphdJ74cDNwdNCw (Voz en el anuncio)
 
 https://github.com/atomms
 
+https://es.linkedin.com/in/profe-html5-java-sanz-goizueta
+
 https://github.com/N0tM3
 
 https://github.com/Danielvgftv
+
+
 
 ### Recursos que nos han ayudado:
 http://www.androidhive.info/2016/06/android-getting-started-firebase-simple-login-registration-auth/
