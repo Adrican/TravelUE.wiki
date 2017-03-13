@@ -53,7 +53,7 @@ At the beggining we had an idea for the logo and the esthetic of the app, we had
 
 * Register window
 
-<p align="center"><img src ="(http://i.imgur.com/u1JVe0M.png"</img></p>
+<p align="center"><img src ="http://i.imgur.com/u1JVe0M.png"</img></p>
 
 * Second Register Window
 
