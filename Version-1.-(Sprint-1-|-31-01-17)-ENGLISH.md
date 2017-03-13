@@ -40,7 +40,7 @@ We have used the free font [Mistletoe de Barland](http://www.dafont.com/es/searc
 ### Color palette
 
 * We have used the following color palette. It is noted, that we use different tones to represent shades.
-![](http://i.imgur.com/hsqVJuY.png)
+<p align="center">![](http://i.imgur.com/hsqVJuY.png)</p>
 
 ### Mock Ups
 You can see the different windows created at the beggining of the app in the following link for Mock Up
@@ -49,7 +49,7 @@ You can see the different windows created at the beggining of the app in the fol
 
 At the beggining we had an idea for the logo and the esthetic of the app, we had some different options for the logo that we discard until we selected the following logo.
 
-![](http://i.imgur.com/sqwyUsg.png)
+<p align="center">![](http://i.imgur.com/sqwyUsg.png)</p>
 
 * Register window
 
